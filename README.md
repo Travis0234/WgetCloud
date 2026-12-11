@@ -1,6 +1,6 @@
 # 🌐 WgetCloud - 顶级专线机场
 
-> **更新月日：1205**
+> **更新月日：1211**
 
 **[ 👉 点击此处：前往 WgetCloud 官方注册地址](https://invite.wgetcloud.ltd/auth/register?code=7qdxzZ)**
 
