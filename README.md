@@ -39,17 +39,11 @@
 ### 📊 性能实测与分析
 #### 1. 晚高峰测速表现
 
-![测速实测](https://jichangtuijian.com/uploads/jichang/gacloud/2026-09-20%E7%94%B5%E4%BF%A1%E6%B5%8B%E9%80%9F.webp)
+![测速实测](images/wgetcloud-speed.jpg)
 
-测速数据（2026 年 9–10 月上海电信出口实测）：港/台/新/日/美约 60–71 MB/s，延迟 40–80ms；俄罗斯约 0.2 MB/s，基本不可用。
+#### 2. 节点链路分析
 
-#### 2. 流媒体解锁报告
-
-流媒体解锁：Disney+ ✅；Netflix 多数 ✅（亚太地区）；欧洲 Netflix 多数失败；OpenAI ⚠️（香港节点仅 App 端可用）；Gemini 失败。
-
-#### 3. 节点链路分析
-
-![节点分析](https://jichangtuijian.com/uploads/jichang/gacloud/2026-09-20%E6%8B%93%E6%89%91%E7%BB%93%E6%9E%84.webp)
+![节点分析](images/wgetcloud-node.webp)
 
 测速图/数据来源：机场推荐与机场评测、丙醛说。
 
