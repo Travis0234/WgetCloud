@@ -10,8 +10,9 @@
 
 ### 📖 品牌介绍
 * **官方名称：** WgetCloud
-* **官网：** [WgetCloud - Register](https://invite.wgetcloud.ltd/auth/register?code=7qdxzZ)
-* **我的邀请码：** [https://dub.sh/pLMwpmY](https://dub.sh/pLMwpmY)
+* **官网：** [官网](https://invite.wgetcloud.ltd/auth/register?code=7qdxzZ)
+* **邀请码：** [https://dub.sh/pLMwpmY](https://dub.sh/pLMwpmY)
+* **备用链接：** [备用链接](https://go.travisbreaker34.dpdns.org/wgetcloud)
 * **行业地位：** **顶级专线机场**，名气极大。线路和稳定性都是**第一梯队**，速度很好看，晚高峰也很稳。有人说它**超越 Nexitally**，就是价格不低，钱包不太好受。适合**对速度和稳定要求很高、预算充足**的朋友。
 * 🎁 最新优惠码与测速见博客评测：[【顶级】WgetCloud 专线机场](https://travisblog.qzz.io/article/wgetcloud-review)
 
